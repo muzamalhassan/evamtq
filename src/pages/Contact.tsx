@@ -70,7 +70,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-1">Phone</h3>
-                    <p className="text-gray-600">+92-XXX-XXXXXXX</p>
+                    <p className="text-gray-600">+92-347-7530150</p>
                     <p className="text-sm text-gray-500 mt-1">Mon-Fri 9am-6pm PST</p>
                   </div>
                 </div>
